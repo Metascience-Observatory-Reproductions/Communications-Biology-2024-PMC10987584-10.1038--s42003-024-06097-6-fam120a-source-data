@@ -14,6 +14,10 @@ Niu L., Li Y., Huang G., Huang W., Fu J., Feng L. "FAM120A deficiency improves r
 [doi:10.1038/s42003-024-06097-6](https://doi.org/10.1038/s42003-024-06097-6) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC10987584).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The workbook `42003_2024_6097_MOESM3_ESM.xlsx` is "Supplementary Data 1". It has ten sheets with headers such as "Figure 1d: FAM120A mRNA level". Five (Figure 1, 2, 4, 6 and S1&S2) are transcribed cell by cell in `PMC10987584-fam120a-source-data.csv` (2,455 cells).
@@ -229,7 +233,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the Project of Department of Science and Technology of Sichuan Province (2022JDKP0079)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
